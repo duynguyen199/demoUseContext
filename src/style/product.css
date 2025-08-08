@@ -1,0 +1,23 @@
+.product {
+  display: flex;
+  justify-content: center;
+}
+.product-info {
+  margin-right: 15px;
+  border: 1px solid #f4f4f4;
+}
+.detail {
+  list-style: none;
+  padding-left: 0;
+  margin: 15px;
+
+  text-align: left;
+}
+.product-button{
+    background-color: #017bff;  
+    width: 90px;
+    height: 40px;
+    color: white;
+    border: none;
+    
+}
